@@ -1,4 +1,4 @@
-Not including the $~35 programmer, each U2F token should cost about $4.5 in parts.
+Not including the programmer, each U2F token should cost about $4.5 in parts.
 
 ## SMT Parts
 
