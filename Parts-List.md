@@ -1,3 +1,5 @@
+Not including the $~35 programmer, each U2F token should cost about $4.5 in parts.
+
 ## SMT Parts
 
 You need these 8 surface mount parts per U2F token which can all be purchased from Digikey (totals ~$3 per board):
