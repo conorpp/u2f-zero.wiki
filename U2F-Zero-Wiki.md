@@ -1,7 +1,3 @@
-U2F Zero Wiki
-=============
-
-
 ### Table of contents
 
 * Parts list
