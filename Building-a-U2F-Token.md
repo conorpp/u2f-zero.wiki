@@ -38,7 +38,7 @@ First we need to configure the U2F token with a set up build.  This is to config
 
 1.  Connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
 
-    ![](http://i.imgur.com/hO4rhoQ.jpg)
+    ![](http://i.imgur.com/St418gF.jpg)
 
 2.  Open up Simplicity Studio.  On the left, click "Refresh detected hardware."  The debugger you are using should show up.  Under the debugger, it should detect "EFM8UB11F16G-QSOP24."  If this doesn't happen, make sure you soldered it correctly.  If the debugger is clearly having issues, try resetting it using Silicon Lab's [reset utility](http://www.silabs.com/Support%20Documents/Software/usb_reset_utility.zip).
 
