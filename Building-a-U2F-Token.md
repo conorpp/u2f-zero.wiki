@@ -29,19 +29,8 @@ You should be able to complete these instructions whether if you're on Windows, 
     sudo pip install -r requirements.txt
     ```
 
-5.  If you're on Linux, some HID devices are only accessible to root.  So you will need to add a udev rule.
+5.  If you're on Linux, some HID devices are only accessible to root.  So you will need to [add a udev rule for U2F Zero](https://github.com/conorpp/u2f-zero/wiki/Using-U2F-Token-on-Linux-(udev)).
 
-    * Open `/etc/udev/70-u2f.rules`
-    * Add the following:
-
-    ```bash
-    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="8acf", TAG+="uaccess"
-    ```
-    * Save and run:
-
-    ```bash
-    sudo udevadm trigger
-    ```
 
 ### Configuring
 
