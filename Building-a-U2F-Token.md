@@ -35,7 +35,7 @@ You should be able to complete these instructions whether if you're on Windows, 
     * Add the following:
 
     ```bash
-    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="096e", ATTRS{idProduct}=="0850", TAG+="uaccess"
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="8acf", TAG+="uaccess"
     ```
     * Save and run:
 
@@ -47,7 +47,7 @@ You should be able to complete these instructions whether if you're on Windows, 
 
 First we need to configure the U2F token with a set up build.  This is to configure the ATECC508 secure element.
 
-1.  Connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.
+1.  Connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
 
     ![](http://i.imgur.com/hO4rhoQ.jpg)
 
