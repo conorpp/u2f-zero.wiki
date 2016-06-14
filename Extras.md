@@ -11,6 +11,6 @@ You can access the U2F Zero's internal random number generator to get some high 
 cd tools/u2f_zero_client
 ./client.py rng
 
-# seed 
+# or seed 
 ./client.py seed < /dev/urandom
 ```
