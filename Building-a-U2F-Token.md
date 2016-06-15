@@ -16,7 +16,7 @@ You should be able to complete these instructions whether if you're on Windows, 
 
     ```
     # Ubuntu
-    sudo apt-get install
+    sudo apt-get install openssl libssl-dev
     # Or use OS X equivalent or Cygwin on windows 
     ```
 
