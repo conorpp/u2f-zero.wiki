@@ -14,11 +14,11 @@ You should be able to complete these instructions whether if you're on Windows, 
 
 2.  Install Python and pip.
 
-3.  Install openssl and openssl development packages.
+3.  Install OpenSSL and USB development packages.
 
     ```
     # Ubuntu
-    sudo apt-get install openssl libssl-dev
+    sudo apt-get install openssl libssl-dev libusb-1.0-0-dev
     # Or use OS X equivalent or Cygwin on windows 
     ```
 
