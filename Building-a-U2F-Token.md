@@ -44,7 +44,7 @@ First we need to configure the U2F token with a set up build.  This is to config
 
 2.  Open up Simplicity Studio.  On the left, click "Refresh detected hardware."  The debugger you are using should show up.  Under the debugger, it should detect "EFM8UB11F16G-QSOP24."  If this doesn't happen, make sure you soldered it correctly.  If the debugger is clearly having issues, try resetting it using Silicon Lab's [reset utility](http://www.silabs.com/Support%20Documents/Software/usb_reset_utility.zip).
 
-3.  Once detected, click on "Flash Programmer" and flash the device with firmware/release/SETUP.hex.
+3.  Once detected, click on "Flash Programmer" and erase and flash the device with firmware/release/SETUP.hex.
 
 4.  Now open a terminal.  We will run a set of small scripts to get a generated public key from the U2F token
 to use for attestation.  That public key will be included in the final build.
