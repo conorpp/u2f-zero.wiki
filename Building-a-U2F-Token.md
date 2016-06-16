@@ -61,7 +61,7 @@ to use for attestation.  That public key will be included in the final build.
 
     # Now to lock ATECC508 configuration, pull public key, and create attestation certificate
     cd ../..
-    ./setup_device.sh
+    ./setup_device.sh gencert/ca/key.pem    # or path to your preferred signing key
     ```
 
     If you're on Cygwin/Windows, then it should go ahead and rebuild and reprogram.  If it works, you're done.
