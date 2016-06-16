@@ -10,7 +10,7 @@ You should be able to complete these instructions whether if you're on Windows, 
 
 1.  First you should install [Simplicity Studio](http://www.silabs.com/products/mcu/Pages/simplicity-studio.aspx) from Silicon Labs.
 
-* Once installed, open it and install "EFM8/C8051 8-bit Products"
+    * Once installed, open it and install "EFM8/C8051 8-bit Products"
 
 2.  Install Python and pip.
 
