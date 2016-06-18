@@ -46,8 +46,7 @@ First we need to configure the U2F token with a set up build.  This is to perman
 
 3.  Once detected, click on "Flash Programmer" and erase and flash the device with firmware/SETUP.hex.
 
-4.  Now open a terminal.  We will run a set of small scripts to get a generated public key from the U2F token
-to use for attestation.  That public key will be included in the final build.
+4.  Now open a terminal.  We will run a set of small scripts to generate an attestation key pair on the U2F token.  The public key will be read and signed to make a certificate.  That certificate will be included in the final build.  The private key is storage on the token and is write only in hardware.
 
     ```
     # First let's compile the openssl C programs
@@ -60,8 +59,6 @@ to use for attestation.  That public key will be included in the final build.
     ./genca.sh
 
     # Now to lock ATECC508 configuration, pull public key, and create attestation certificate
-    # The U2F token will generate the attestation key pair.  The private key is write only, i.e.
-    # it cannot be read from device with some serious lab equipment and skill. 
     cd ../..
     ./setup_device.sh gencert/ca/key.pem    # or path to your preferred signing key
     ```
