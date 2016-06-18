@@ -69,7 +69,7 @@ to use for attestation.  That public key will be included in the final build.
     If you're on Linux or OS X, then you will have to go to Simplicity Studio and build the project.  It will be
     different after running `setup_device.sh` because a new attestation certificate will be inserted into source.
 
-    * Open Simplicity Studio
+    * Open Simplicity Studio and open Simplicity IDE
     * Click File -> Import
     * General -> Existing Projects into Workspace
     * Select root directory and choose the firmware/ directory
