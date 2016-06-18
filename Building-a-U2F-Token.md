@@ -64,10 +64,8 @@ to use for attestation.  That public key will be included in the final build.
     ./setup_device.sh gencert/ca/key.pem    # or path to your preferred signing key
     ```
 
-    If you're on Cygwin/Windows, then it should go ahead and rebuild and reprogram.  If it works, you're done.
-
-    If you're on Linux or OS X, then you will have to go to Simplicity Studio and build the project.  It will be
-    different after running `setup_device.sh` because a new attestation certificate will be inserted into source.
+    Now that we have signed the public key and the script stored the resulting certificate in the
+    source code, we can build the project and program the U2F Token.
 
     * Open Simplicity Studio and open Simplicity IDE
     * Click File -> Import
