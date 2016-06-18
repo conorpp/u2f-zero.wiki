@@ -24,4 +24,4 @@ cd tools/u2f_zero_client
 ./client.py wipe
 ```
 
-You will have to press the button 5 times.
+You will have to press the button 5 times.  You cannot undo this.
