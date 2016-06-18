@@ -46,7 +46,7 @@ First we need to configure the U2F token with a set up build.  This is to perman
 
 3.  Once detected, click on "Flash Programmer" and erase and flash the device with firmware/SETUP.hex.
 
-4.  Now open a terminal.  We will run a set of small scripts to generate an attestation key pair on the U2F token.  The public key will be read and signed to make a certificate.  That certificate will be included in the final build.  The private key is storage on the token and is write only in hardware.
+4.  Now open a terminal.  We will run a set of small scripts to generate an attestation key pair on the U2F token.  The public key will be read and signed to make a certificate.  That certificate will be included in the final build.  The private key is stored on the token and is write only in hardware.
 
     ```
     # First let's compile the openssl C programs
