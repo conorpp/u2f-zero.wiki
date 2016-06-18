@@ -75,4 +75,6 @@ First we need to configure the U2F token with a set up build.  This is to perman
 
 If the LED is pulsing a green light then it is working.
 
+# Trouble shooting
 
+If you have any problems please [open an issue](https://github.com/conorpp/u2f-zero/issues/new).
