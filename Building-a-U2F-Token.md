@@ -36,7 +36,7 @@ You should be able to complete these instructions whether if you're on Windows, 
 
 ### Configuring
 
-First we need to configure the U2F token with a set up build.  This is to configure the ATECC508 secure element.
+First we need to configure the U2F token with a set up build.  This is to permanently configure the ATECC508 secure element and generate a unique attestation certificate.
 
 1.  Connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
 
@@ -60,6 +60,8 @@ to use for attestation.  That public key will be included in the final build.
     ./genca.sh
 
     # Now to lock ATECC508 configuration, pull public key, and create attestation certificate
+    # The U2F token will generate the attestation key pair.  The private key is write only, i.e.
+    # it cannot be read from device with some serious lab equipment and skill. 
     cd ../..
     ./setup_device.sh gencert/ca/key.pem    # or path to your preferred signing key
     ```
