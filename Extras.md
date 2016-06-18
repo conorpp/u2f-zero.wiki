@@ -24,4 +24,4 @@ cd tools/u2f_zero_client
 ./client.py wipe
 ```
 
-After pressing the button, all the keys will be wiped.  You cannot undo this.
+After pressing the button 5 times, all the keys will be wiped.  You cannot undo this.
