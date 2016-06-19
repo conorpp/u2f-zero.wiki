@@ -13,7 +13,7 @@ There are 3 main requirements that are implemented:
 * Tamper resistance
 * Good random number generation
 
-These requirements are provided using the ATECC508 chip by Atmel.  It's a security peripheral that handles 256 bit ECC operations over the full key life cycle.  It has on chip true random number generation (TRNG) and atomic counters.  It also includes voltage and temperature  sensors to detect tampering.  All secret keys are write only -- keys can only be generated on chip using the internal TRNG which ensures no problems secret information leakage.
+These requirements are implemented with the ATECC508 chip by Atmel.  It's a security peripheral that handles 256 bit ECC operations over the full key life cycle.  It has on chip true random number generation (TRNG) and atomic counters.  It also includes voltage and temperature  sensors to detect tampering.  All secret keys are write only -- keys can only be generated on chip using the internal TRNG which ensures no problems secret information leakage.
 
 Side channels
 -------------
