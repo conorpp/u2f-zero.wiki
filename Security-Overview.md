@@ -2,7 +2,7 @@ Threat model
 ------------
 Assuming any adversary can:
 * Control any computer the token gets plugged into
-* Briefly gain physical access to the U2F token
+* Gain physical access to the U2F token
 
 That adversary will not be able to gleam any secret information or be able to duplicate the key.  If the key is to be stolen, however, then obviously he could use the U2F token to maliciously pose as someone else.  So the threat model is similar to a modern car key in that it cannot be duplicated but could physically be stolen.
 
