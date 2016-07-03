@@ -29,3 +29,5 @@ You can also use an air solder gun, paste, and stencil which I find a little eas
 
 Here is an [OSH park link](https://oshpark.com/shared_projects/Rq9evtm7) you can just use.
 Or you can upload the source to your preferred PCB vendor.
+
+There is also a [panelized version of U2F Zero](https://i.imgur.com/yaNmOzT.png) you can use that may reduce costs if you're planning to making more than one.  Just export gerbers from `hardware/u2f-zero-panel.kicad_pcb`.
