@@ -2,9 +2,11 @@ Not including the programmer, each U2F token should cost about $4.5 in parts.
 
 ## SMT Parts
 
-You need these 8 surface mount parts per U2F token which can all be purchased from Digikey (totals ~$3 per board):
+You need these 8 surface mount parts per U2F token which can all be purchased from Digikey or Mouser (totals ~$3 per board):
 
-* Microcontroller [EFM8UB11F16G-C-QSOP24](http://www.digikey.com/product-detail/en/silicon-labs/EFM8UB11F16G-C-QSOP24/336-3411-5-ND/5592439)
+* Microcontroller 
+    * Digikey: [EFM8UB11F16G-C-QSOP24](http://www.digikey.com/product-detail/en/silicon-labs/EFM8UB11F16G-C-QSOP24/336-3411-5-ND/5592439)
+    * Mouser: [EFM8UB11F16G-C-QSOP24](http://www.mouser.com/Search/ProductDetail.aspx?qs=h6RIvS%252bzmlfRbNYtg60NqQ%3d%3d)
 * Secure element [ATECC508A-SOIC8](http://www.digikey.com/product-detail/en/atmel/ATECC508A-SSHDA-B/ATECC508A-SSHDA-B-ND/5213053)
 * [RGB LED](http://www.digikey.com/product-detail/en/LTST-C19HE1WT/160-2162-1-ND/4866310) for status indication.
 * 100 Ohm current limiting [resistor](http://www.digikey.com/product-detail/en/CRCW0603100RFKEA/541-100HCT-ND/1179695).
