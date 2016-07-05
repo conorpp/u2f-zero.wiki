@@ -29,7 +29,9 @@ You can also use an air solder gun, paste, and stencil which I find a little eas
 
 ## PCBs
 
-Here is an [OSH park link](https://oshpark.com/shared_projects/Rq9evtm7) you can just use.
+Here is an [OSH park link](https://oshpark.com/shared_projects/Rq9evtm7) you can just use.  Warning: these PCBs are 1.6 mm
+thick which is slightly too small for USB and you will have to add electrical tape or something similar.  You can get a ten pack of PCBs from DirtyPCBs that are 2 mm and will fit a USB socket fine for $34.
+
 Or you can upload the source to your preferred PCB vendor.
 
 There is also a [panelized version of U2F Zero](https://i.imgur.com/yaNmOzT.png) you can use that may reduce costs if you're planning to making more than one.  Just export gerbers from `hardware/u2f-zero-panel.kicad_pcb`.
