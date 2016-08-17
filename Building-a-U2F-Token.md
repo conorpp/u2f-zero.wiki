@@ -57,10 +57,12 @@ First we need to configure the U2F token with a set up build.  This is to perman
 
     # Now we can generate a "CA" key pair that will sign our attestation key.
     # If you have a different key that you would like to use to sign, skip this step.
+    # You only need to do this once.
     cd ca/
     ./genca.sh
 
     # Now to lock ATECC508 configuration, pull public key, and create attestation certificate
+    # This should be done for every token.
     cd ../..
     ./setup_device.sh gencert/ca/key.pem    # or path to your preferred signing key
     ```
