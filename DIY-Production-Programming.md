@@ -32,3 +32,6 @@ Each consecutive programming will increment the serial number used each time so 
 Every once in a while, one of the programmers can go into a bad state and hang or even hang other programmers.
 If this happens, just stop the process, unplug/plug back in the programmers, and restart.  Be sure to update the serial number to be different if it's important for all the serial numbers to be different.
 
+# Bad debugger/programmer
+
+If your programmer seems like it is persistently bad, try using the Silabs USB Reset Utility on it.
