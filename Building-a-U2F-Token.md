@@ -4,7 +4,8 @@ After [buying the parts](https://github.com/conorpp/u2f-zero/wiki/Parts-List), y
 
 # Programming
 
-You should be able to complete these instructions whether if you're on Windows, OS X, or Linux.
+You should be able to complete these instructions whether if you're on Windows, OS X, or Linux.  If you're interested
+in programming large volumes, check out [DIY Production programming](https://github.com/conorpp/u2f-zero/wiki/DIY-Production-Programming) instructions.
 
 ### Prerequisites
 
