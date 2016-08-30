@@ -52,15 +52,18 @@ First we need to configure the U2F token with a set up build.  This is to perman
 4.  Now open a terminal.  We will run a set of small scripts to generate an attestation key pair on the U2F token.  The public key will be read and signed to make a certificate.  That certificate will be included in the final build.  The private key is stored on the token and is write only in hardware.
 
     ```
-    # First let's compile the openssl C programs
-    cd tools/gencert/
-    make
-
     # Now we can generate a "CA" key pair that will sign our attestation key.
     # If you have a different key that you would like to use to sign, skip this step.
     # You only need to do this once.
     cd ca/
     ./genca.sh
+
+    # First let's compile the openssl C programs
+    cd tools/gencert/
+    # You should edit the fields in signcert.c so that the signer fields match exactly that of the 
+    # certificate you just generated.  This is important for device attestation.  This only matters
+    # for organizations or other specific uses.  Don't need for regular use.
+    make
 
     # Now to lock ATECC508 configuration, pull public key, and create attestation certificate
     # This should be done for every token.
