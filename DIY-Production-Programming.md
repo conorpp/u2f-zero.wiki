@@ -9,7 +9,7 @@ This section details how to program U2F Zeros in quick succession.  If you're fi
 * Windows
 * Install everything noted from [basic instructions](https://github.com/conorpp/u2f-zero/wiki/Building-a-U2F-Token#prerequisites).  Use Cygwin.
 * Install extra tools from [Silabs](https://www.silabs.com/products/mcu/Pages/8-bit-microcontroller-software.aspx).  Install the Flash Programming Utilities and the USB Reset Utility.  For the Flash Programming Utilities, edit PATH environment variable to include "FlashUtilCL.exe".  For me, this meant adding "C:\SiLabs\MCU\Utilities\FLASH Programming\Static Programmers\Command-Line" to my PATH.
-* You should have simplicity studio installed which comes with the Keil Compiler.  Add the compiler binary to your PATH as well.  For me, I had to add "".
+* You should have simplicity studio installed which comes with the Keil Compiler.  Add the compiler binary "C51.exe" to be on your PATH as well.  For me, I had to add "C:\SiliconLabs\SimplicityStudio\v3\developer\toolchains\keil_8051\9.53\BIN".
 
 ## Usage
 
