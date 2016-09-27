@@ -1,3 +1,15 @@
+### What LED colors mean
+
+|Color | Meaning|
+|------|---------|
+|Green      | Idle|
+|Blue       | Idle with button pressed|
+|Orange     | Registration or Authenticate Request waiting for button to be pressed|
+|Light Blue | Registration or Authentication successful|
+|Red        | Error or keys wiping request pending which needs 5 button presses|
+
+
+
 ### Case for U2F Zero
 
 I made a case that you can 3D print for a U2F Zero.  See [hardware/case](https://github.com/conorpp/u2f-zero/blob/master/hardware/case/u2f-zero-case%20.stl).
@@ -24,4 +36,4 @@ cd tools/u2f_zero_client
 ./client.py wipe
 ```
 
-After pressing the button 5 times, all the keys will be wiped.  You cannot undo this.
+The LED will turn red and after pressing the button 5 times, all the keys will be wiped.  You cannot undo this.
