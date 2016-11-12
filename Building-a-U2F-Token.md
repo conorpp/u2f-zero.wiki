@@ -11,7 +11,10 @@ in programming large volumes, check out [DIY Production programming](https://git
 
 1.  First you should install [Simplicity Studio](http://www.silabs.com/products/mcu/Pages/simplicity-studio.aspx) from Silicon Labs.
 
+    * If you're using Simplicity 4, while installing, search for "EFM8UB11F16G-C-QSOP24" device and install it.
     * Once installed, open it and install "EFM8/C8051 8-bit Products"
+
+    
 
 2.  Install Python and pip.
 
