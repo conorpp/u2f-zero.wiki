@@ -83,6 +83,8 @@ First we need to configure the U2F token with a set up build.  This is to perman
     * Select root directory and choose the firmware/ directory
     * Finish
     * Build project and then program U2F Token with `firmware/release/u2f-firmware.hex`
+        * You can find programmer from Tools -> Flash Programmer
+        * If device is not showing up, try right clicking on debugger under devices and "Device configuration..." then select target part "EFM8UB11F16G-C-QSOP24"
 
 If the LED is pulsing a green light then it is working.
 
