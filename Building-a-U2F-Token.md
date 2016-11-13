@@ -21,7 +21,7 @@ in programming large volumes, check out [DIY Production programming](https://git
 
     ```
     # Ubuntu
-    sudo apt-get install openssl libssl-dev libusb-1.0-0-dev
+    sudo apt-get install openssl libssl-dev libusb-1.0-0-dev libudev-dev
     # Or use OS X equivalent or Cygwin on windows 
     ```
 
