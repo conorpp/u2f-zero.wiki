@@ -9,7 +9,7 @@ in programming large volumes, check out [DIY Production programming](https://git
 
 ### Prerequisites
 
-1.  First you should install [Simplicity Studio 3](https://www.silabs.com/products/mcu/Pages/simplicity-studio-version3.aspx) from Silicon Labs.
+1.  First you should install [Simplicity Studio 3](https://www.silabs.com/products/mcu/Pages/simplicity-studio-version3.aspx) from Silicon Labs.  Simplicity Studio 4 [will not work](https://github.com/conorpp/u2f-zero/issues/31).
 
     * Once installed, open it and install "EFM8/C8051 8-bit Products"
 
