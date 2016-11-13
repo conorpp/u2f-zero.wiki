@@ -33,7 +33,7 @@ Here I will provide links you can use to purchase PCBs.  You can order from Osh 
 
 You can order panelized or non-panelized from Dirty PCBs.  Free shipping is available and costs about $3.5 or $1.13 per PCB respectively.  You can get a long lasting ENIG finish for an extra $15.
 
-* [Osh Park](https://oshpark.com/shared_projects/Rq9evtm7)
+* [Osh Park](https://oshpark.com/shared_projects/Rq9evtm7) (** Only 1.6 mm, too thin **)
 * [Panelized Dirty PCBs](http://dirtypcbs.com/view.php?share=23162&accesskey=) (**You must select 2 mm!**)
 * [Non-panelized Dirty PCBs](http://dirtypcbs.com/view.php?share=23163&accesskey=55a79f0109115389d565f9a46bd1a4ac) (**You must select 2 mm!**)
 
