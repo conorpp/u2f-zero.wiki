@@ -40,3 +40,8 @@ You can order panelized or non-panelized from Dirty PCBs.  Free shipping is avai
 Alternatively you can upload the source to your preferred PCB vendor.
 
 Thanks to [gregose](https://github.com/gregose) for panelizing the boards.
+
+## Stencils (optional)
+
+Link to OSH Stencils for a stencil.  Note these will only work with the boards linked above, and not what is currently in git repo.
+*  https://www.oshstencils.com/#projects/2970c681c7ae11407329140579aec0a571775fe2
