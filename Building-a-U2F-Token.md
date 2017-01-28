@@ -39,19 +39,53 @@ in programming large volumes, check out [DIY Production programming](https://git
 
 ### Configuring
 
+#### Using a programmer
+
+If you are using a programmer, connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
+
+![](http://i.imgur.com/St418gF.jpg)
+
+You will erase and program by using the flash programming utility in Simplicity Studio.
+Open up Simplicity Studio.  On the left, click "Refresh detected hardware."  The debugger you are using should show up.  Under the debugger, it should detect "EFM8UB11F16G-QSOP24."  If this doesn't happen, make sure you soldered it correctly.  If the debugger is clearly having issues, try resetting it using Silicon Lab's [reset utility](http://www.silabs.com/Support%20Documents/Software/usb_reset_utility.zip).
+
+ Once detected, click on "Flash Programmer" and erase the device.
+
+#### Using the USB HID bootloader
+
+Right now I only have instructions for Windows.  There is a python program that will do the loading on any platform.  I haven't found a program for converting a hex file to a boot record file needed for loading.  If someone finds or writes something, please let me know.
+
+In order for firmware to be able to fit with a bootloader, you must remove some of the extra functionality.
+Open `app.h` in firmware/inc and make sure this definitions are commented out.  If you don't do this, you will brick it and will need a programmer.
+
+```c
+// Comment these out to fit firmware with a bootloader.
+//#define U2F_SUPPORT_WINK
+//#define U2F_SUPPORT_HID_LOCK
+//#define U2F_SUPPORT_RNG_CUSTOM
+//#define U2F_SUPPORT_SEED_CUSTOM
+```
+
+Download the [bootloader utilities](http://www.silabs.com/Support%20Documents/Software/AN945SW.zip) from Silicon Labs and go to `Tools/Windows`.
+
+To load a program, run these two commands.
+
+```bash
+# convert firmware hex file to boot record
+hex2boot.exe name.hex -o name.boot
+
+# load the boot record (device must be plugged in and in bootloader mode).
+efm8load.exe name.boot
+```
+
+#### Building / programming.
+
 First we need to configure the U2F token with a set up build.  This is to permanently configure the ATECC508 secure element, generate unique device secrets, and upload a device attestation key pair.
 
-1.  Connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
+1. With programmer or USB HID bootloader, flash the device with `firmware/SETUP.hex`.
 
-    ![](http://i.imgur.com/St418gF.jpg)
+    1.a *Optional*:  If you would like to build `firmware/SETUP.hex` yourself, just uncomment `ATECC_SETUP_DEVICE` in `app.h`, then rebuild and `firmware/release/u2f-firmware.hex` will be a new setup build.
 
-2.  Open up Simplicity Studio.  On the left, click "Refresh detected hardware."  The debugger you are using should show up.  Under the debugger, it should detect "EFM8UB11F16G-QSOP24."  If this doesn't happen, make sure you soldered it correctly.  If the debugger is clearly having issues, try resetting it using Silicon Lab's [reset utility](http://www.silabs.com/Support%20Documents/Software/usb_reset_utility.zip).
-
-3.  Once detected, click on "Flash Programmer" and erase and flash the device with `firmware/SETUP.hex`.
-
-    3.5 *Optional*:  If you would like to build `firmware/SETUP.hex` yourself, just uncomment `ATECC_SETUP_DEVICE` in `app.h`, then rebuild and `firmware/release/u2f-firmware.hex` will be a new setup build.
-
-4.  Now open a terminal.  We will run a set of small scripts to generate device secret and upload a attestation key pair on the U2F token.  The attestation private key and generated master key are each stored on the ATECC508 and are write only in hardware.
+2. Now open a terminal.  We will run a set of small scripts to generate device secrets and upload a attestation key pair on the U2F token.  The attestation private key and generated master key are each stored on the ATECC508 and are write only in hardware.
 
     ```
     # Now we can generate a key pair for U2F device attestation.
@@ -67,17 +101,31 @@ First we need to configure the U2F token with a set up build.  This is to perman
     ./setup_device.sh gencert/ca/key.pem gencert/ca/cert.der   # or path to your preferred attestation key pair
     ```
 
-    The script stored some secrets and public key in the source code file `cert.c`.  We can build the project and program the U2F Token.
+    The script stored some secrets and the public key in the source code file `cert.c`.  We can build the project and program the U2F Token.
 
     * Open Simplicity Studio and open Simplicity IDE
     * Click File -> Import
     * General -> Existing Projects into Workspace
     * Select root directory and choose the firmware/ directory
     * Finish
-    * Build project and then program U2F Token with `firmware/release/u2f-firmware.hex`
-        * You can find programmer from Tools -> Flash Programmer
+    * Build project and then program U2F Token using programmer or USB HID bootloader.  The firmware will be `firmware/release/u2f-firmware.hex`
 
+If the LED is pulsing a green light then it is working.  Double check that register and authenticate work at [U2F Demo](https://demo.yubico.com/u2f).  If register signature fails, it's probably because your attestation key pair is incorrect.
 
-If the LED is pulsing a green light then it is working.
+3. If you used a programmer, you are done.  If you are using the USB HID bootloader and you made a mistake, you
+can put the token back into bootloader mode by running the following.
+
+    ```bash
+    ./u2f_zero_client/client.py bootloader
+    ```
+
+    Once your token is working, you should permanently disable the bootloader.  You can do that by running the following.
+
+    ```bash
+    ./u2f_zero_client/client.py bootloader-destroy
+
+    # Double check that bootloader mode doesn't come on
+    ./u2f_zero_client/client.py bootloader
+    ```
 
 # [Trouble shooting](https://github.com/conorpp/u2f-zero/wiki/Trouble-shooting)
