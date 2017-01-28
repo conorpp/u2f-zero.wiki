@@ -29,6 +29,8 @@ cd tools/u2f_zero_client
 
 ### Resetting the key
 
+This is only valid for older 1.0 version builds.  1.1 version and up support unlimited keys.
+
 U2F Zero has 15 slots to register services.  You can delete all registered keys by running the following
 
 ```bash
