@@ -39,7 +39,7 @@ in programming large volumes, check out [DIY Production programming](https://git
 
 ### Configuring
 
-First we need to configure the U2F token with a set up build.  This is to permanently configure the ATECC508 secure element and generate a unique attestation certificate.
+First we need to configure the U2F token with a set up build.  This is to permanently configure the ATECC508 secure element, generate unique device secrets, and upload a device attestation key pair.
 
 1.  Connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
 
@@ -51,30 +51,23 @@ First we need to configure the U2F token with a set up build.  This is to perman
 
     3.5 *Optional*:  If you would like to build `firmware/SETUP.hex` yourself, just uncomment `ATECC_SETUP_DEVICE` in `app.h`, then rebuild and `firmware/release/u2f-firmware.hex` will be a new setup build.
 
-4.  Now open a terminal.  We will run a set of small scripts to generate an attestation key pair on the U2F token.  The public key will be read and signed to make a certificate.  That certificate will be included in the final build.  The private key is stored on the token and is write only in hardware.
+4.  Now open a terminal.  We will run a set of small scripts to generate device secret and upload a attestation key pair on the U2F token.  The attestation private key and generated master key are each stored on the ATECC508 and are write only in hardware.
 
     ```
-    # Now we can generate a "CA" key pair that will sign our attestation key.
-    # If you have a different key that you would like to use to sign, skip this step.
+    # Now we can generate a key pair for U2F device attestation.
+    # If you have a different prime256v1 ECC key pair that you would like to use, skip this step.
     # You only need to do this once.
     cd ca/
     ./genca.sh
 
-    # First let's compile the openssl C programs
-    cd tools/gencert/
-    # You should edit the fields in signcert.c so that the signer fields match exactly that of the 
-    # certificate you just generated.  This is important for device attestation.  This only matters
-    # for organizations or other specific uses.  Don't need for regular use.
-    make
 
-    # Now to lock ATECC508 configuration, pull public key, and create attestation certificate
+    # Now to lock ATECC508 configuration, generate device secrets, and upload the private key.
     # This should be done for every token.
     cd ../..
-    ./setup_device.sh gencert/ca/key.pem    # or path to your preferred signing key
+    ./setup_device.sh gencert/ca/key.pem gencert/ca/cert.der   # or path to your preferred attestation key pair
     ```
 
-    We have signed the public key and the script stored the resulting certificate in the
-    source code.  We can build the project and program the U2F Token.
+    The script stored some secrets and public key in the source code file `cert.c`.  We can build the project and program the U2F Token.
 
     * Open Simplicity Studio and open Simplicity IDE
     * Click File -> Import
