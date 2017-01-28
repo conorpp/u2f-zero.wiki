@@ -13,6 +13,9 @@ This section details how to program U2F Zeros in quick succession.  If you're fi
 
 ## Usage
 
+Check to make sure your correct attestation key pair is being used by looking at the variables defined at the 
+top of `tools/monitor.sh`.
+
 Plug in your debugger/programmer(s).  Open a Cygwin terminal and navigate to ./tools and run `monitor.sh [serial-number-start]`.
 It should list the serial numbers of each programmer that is plugged in:
 
