@@ -94,6 +94,10 @@ First we need to configure the U2F token with a set up build.  This is to perman
     cd ca/
     ./genca.sh
 
+    # The generated certificate is self-signed and can be used for attestation.  If you have a different
+    # signing key you would like to use to make the attestation cert, you can run this script 
+    # (OPTIONAL, only do this if you know what you're doing)
+    ./ca_sign <attestation-private-key> <root-certificate> <root-private-key> <output-name>
 
     # Now to lock ATECC508 configuration, generate device secrets, and upload the private key.
     # This should be done for every token.
