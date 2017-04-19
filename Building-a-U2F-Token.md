@@ -31,7 +31,7 @@ in programming large volumes, check out [DIY Production programming](https://git
     ```
     git clone https://github.com/conorpp/u2f-zero.git
     cd u2f-zero/tools/u2f_zero_client
-    sudo pip install -r requirements.txt
+    sudo pip install -r requirements.txt --upgrade
     ```
 
 5.  If you're on Linux, some HID devices are only accessible to root.  So you will need to [add a udev rule for U2F Zero](https://github.com/conorpp/u2f-zero/wiki/Using-U2F-Token-on-Linux-(udev)).
