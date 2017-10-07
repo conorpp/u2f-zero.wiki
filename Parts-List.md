@@ -25,7 +25,9 @@ You need these 8 surface mount parts per U2F token which can all be purchased fr
 
 ## Programmers
 
-You no longer need a programmer.  You can use the build in EFMUB1 USB HID bootloader.  You will have to disable [extra functionality](https://github.com/conorpp/u2f-zero/wiki/Extras-and-Usage) like the user RNG, SEED, wink, and HID locking (none of which is necessary for U2F).
+You no longer need a programmer.  You can use the build in EFMUB1 USB HID bootloader.  You will have to disable [extra functionality](https://github.com/conorpp/u2f-zero/wiki/Extras-and-Usage) like the user RNG, SEED, wink, and HID locking (none of which is necessary for U2F).  Fair warning: if something messes up and the bootloader gets overwritten, you will need a programmer to recover.
+
+You can also use any Arduino board as a programmer.  See this [repository to get going](https://github.com/conorpp/efm8-arduino-programmer).
 
 If you are interested in getting a programmer, read the following.
 You can use any EFM8 Silicon Labs development board. It is available in [Digikey](http://www.digikey.com/product-search/en/programmers-development-systems/evaluation-boards-embedded-mcu-dsp/2621773?k=silicon%20labs%20EFM8) and [Mouser](http://pl.mouser.com/ProductDetail/Silicon-Laboratories/SLSTK2000A/?qs=%2fha2pyFadug%252b2YxPPuWW3YvVwTqX1oufsaus4laUmkmuJxLVsb0u3w%3d%3d) ($30-40).
