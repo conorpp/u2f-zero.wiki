@@ -4,24 +4,24 @@ Not including the programmer, each U2F token should cost about $5 in parts.
 
 You need these 8 surface mount parts per U2F token which can all be purchased from Digikey or Mouser (totals ~$3 per board):
 
-* Microcontroller 
+* Microcontroller (E0)
      * Digikey: [EFM8UB11F16G-C-QSOP24](http://www.digikey.com/product-detail/en/silicon-labs/EFM8UB11F16G-C-QSOP24/336-3411-5-ND/5592439)
      * Mouser: [EFM8UB11F16G-C-QSOP24](http://pl.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyEFM8UB11F16G-C-QSOP24)
-* Secure element:
+* Secure element (A1):
     * Digikey: [ATECC508A-SOIC8](http://www.digikey.com/product-detail/en/atmel/ATECC508A-SSHDA-B/ATECC508A-SSHDA-B-ND/5213053)
     * Mouser: [556-ATECC508A-SSHDAB](http://eu.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyATECC508A-SSHDA-B)
-* [RGB LED] for status indication:
+* [RGB LED] for status indication (RGB1):
     * Digikey: [Lite-On Inc. LTST-C19HE1WT](http://www.digikey.com/product-detail/en/LTST-C19HE1WT/160-2162-1-ND/4866310)
     * Mouser: [Lite-On Inc. LTST-C19HE1WT](http://pl.mouser.com/ProductDetail/Lite-On/LTST-C19HE1WT/?qs=%2fha2pyFaduj%252bwTWyfQGTE13%2fVDgeVH%252b%2f%2fp9uTcaGdS%2fG%2fBcJeNDdqA%3d%3d)
-* 100 Ohm current limiting resistor:
+* 100 Ohm current limiting resistor (R1):
     * Digikey: [Vishay Dale CRCW0603100RFKEA](http://www.digikey.com/product-detail/en/CRCW0603100RFKEA/541-100HCT-ND/1179695)
     * Mouser: [Vishay CRCW0603100RFKEA](http://pl.mouser.com/ProductDetail/Vishay/CRCW0603100RFKEA/)
-* Zener diode for ESD protection:
+* Zener diode for ESD protection (Z1):
     * Digikey: [Toshiba DF5A5.6JE,LM](http://www.digikey.com/product-detail/en/DF5A5.6JE,LM/DF5A5.6JELMCT-ND/5403466)
-*  Push button for user input:
+*  Push button for user input (SW1):
     * Digikey: [E-Switch TL3305AF260QG](http://www.digikey.com/product-detail/en/e-switch/TL3305AF260QG/EG5353CT-ND/5816198)
     * Mouser: [E-Switch TL3305AF260QG](http://pl.mouser.com/ProductDetail/E-Switch/TL3305AF260QG/)
-* [4.7 uF bypass capacitor](http://www.digikey.com/product-detail/en/CL10B475KQ8NQNC/1276-2087-1-ND/3890173) and [0.1 uF bypass capacitor](http://www.digikey.com/product-detail/en/CL05A104MP5NNNC/1276-1443-1-ND/3889529).
+* [4.7 uF bypass capacitor](http://www.digikey.com/product-detail/en/CL10B475KQ8NQNC/1276-2087-1-ND/3890173) (C4) and [0.1 uF bypass capacitor](http://www.digikey.com/product-detail/en/CL05A104MP5NNNC/1276-1443-1-ND/3889529) (C3).
 
 ## Programmers
 
