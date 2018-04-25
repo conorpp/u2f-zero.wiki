@@ -21,6 +21,8 @@ You need these 8 surface mount parts per U2F token which can all be purchased fr
     * Mouser: [E-Switch TL3305AF260QG](http://pl.mouser.com/ProductDetail/E-Switch/TL3305AF260QG/)
 * [4.7 uF bypass capacitor](https://www.digikey.com/product-detail/en/murata-electronics-north-america/GRM21BR71C475KE51L/490-14466-1-ND/6606927) (C4) and [0.1 uF bypass capacitor](https://www.digikey.com/product-detail/en/murata-electronics-north-america/GRM219R71C104MA01J/490-12558-1-ND/5797548) (C3).  All 0805.
 
+Thank you to [thenoviceoof](https://github.com/thenoviceoof) for upgrading the parts to be more hand-solder friendly.
+
 ## Programmers
 
 You no longer need a programmer.  You can use the build in EFMUB1 USB HID bootloader.  You will have to disable [extra functionality](https://github.com/conorpp/u2f-zero/wiki/Extras-and-Usage) like the user RNG, SEED, wink, and HID locking (none of which is necessary for U2F).  Fair warning: if something messes up and the bootloader gets overwritten, you will need a programmer to recover.
