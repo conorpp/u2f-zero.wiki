@@ -11,17 +11,15 @@ You need these 8 surface mount parts per U2F token which can all be purchased fr
     * Digikey: [ATECC508A-SOIC8](http://www.digikey.com/product-detail/en/atmel/ATECC508A-SSHDA-B/ATECC508A-SSHDA-B-ND/5213053)
     * Mouser: [556-ATECC508A-SSHDAB](http://eu.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyATECC508A-SSHDA-B)
 * [RGB LED] for status indication (RGB1):
-    * Digikey: [Lite-On Inc. LTST-C19HE1WT](http://www.digikey.com/product-detail/en/LTST-C19HE1WT/160-2162-1-ND/4866310)
-    * Mouser: [Lite-On Inc. LTST-C19HE1WT](http://pl.mouser.com/ProductDetail/Lite-On/LTST-C19HE1WT/?qs=%2fha2pyFaduj%252bwTWyfQGTE13%2fVDgeVH%252b%2f%2fp9uTcaGdS%2fG%2fBcJeNDdqA%3d%3d)
-* 100 Ohm current limiting resistor (R1):
-    * Digikey: [Vishay Dale CRCW0603100RFKEA](http://www.digikey.com/product-detail/en/CRCW0603100RFKEA/541-100HCT-ND/1179695)
-    * Mouser: [Vishay CRCW0603100RFKEA](http://pl.mouser.com/ProductDetail/Vishay/CRCW0603100RFKEA/)
+    * Digikey: [Cree Inc. CLVBA-FKA](https://www.digikey.com/product-detail/en/cree-inc/CLVBA-FKA-CAEDH8BBB7A363/CLVBA-FKA-CAEDH8BBB7A363CT-ND/2650500)
+* 100 Ohm current limiting resistor 0805 (R1):
+    * Digikey: [Vishay Dale CRCW0805100RFKEA](https://www.digikey.com/product-detail/en/vishay-dale/CRCW0805100RFKEA/541-100CCT-ND/1180669)
 * Zener diode for ESD protection (Z1):
-    * Digikey: [Toshiba DF5A5.6JE,LM](http://www.digikey.com/product-detail/en/DF5A5.6JE,LM/DF5A5.6JELMCT-ND/5403466)
+    * Digikey: [Toshiba DF5A5.6FU](https://www.digikey.com/product-detail/en/toshiba-semiconductor-and-storage/DF5A5.6FUTE85LF/DF5A5.6FUTE85LFCT-ND/4304119)
 *  Push button for user input (SW1):
     * Digikey: [E-Switch TL3305AF260QG](http://www.digikey.com/product-detail/en/e-switch/TL3305AF260QG/EG5353CT-ND/5816198)
     * Mouser: [E-Switch TL3305AF260QG](http://pl.mouser.com/ProductDetail/E-Switch/TL3305AF260QG/)
-* [4.7 uF bypass capacitor](http://www.digikey.com/product-detail/en/CL10B475KQ8NQNC/1276-2087-1-ND/3890173) (C4) and [0.1 uF bypass capacitor](http://www.digikey.com/product-detail/en/CL05A104MP5NNNC/1276-1443-1-ND/3889529) (C3).
+* [4.7 uF bypass capacitor](https://www.digikey.com/product-detail/en/murata-electronics-north-america/GRM21BR71C475KE51L/490-14466-1-ND/6606927) (C4) and [0.1 uF bypass capacitor](https://www.digikey.com/product-detail/en/murata-electronics-north-america/GRM219R71C104MA01J/490-12558-1-ND/5797548) (C3).  All 0805.
 
 ## Programmers
 
