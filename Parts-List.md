@@ -19,7 +19,7 @@ You need these 8 surface mount parts per U2F token which can all be purchased fr
 *  Push button for user input (SW1):
     * Digikey: [E-Switch TL3305AF260QG](http://www.digikey.com/product-detail/en/e-switch/TL3305AF260QG/EG5353CT-ND/5816198)
     * Mouser: [E-Switch TL3305AF260QG](http://pl.mouser.com/ProductDetail/E-Switch/TL3305AF260QG/)
-* [4.7 uF bypass capacitor](https://www.digikey.com/product-detail/en/murata-electronics-north-america/GRM21BR71C475KE51L/490-14466-1-ND/6606927) (C4) and [0.1 uF bypass capacitor](https://www.digikey.com/product-detail/en/murata-electronics-north-america/GRM219R71C104MA01J/490-12558-1-ND/5797548) (C3).  All 0805.
+* [4.7 uF bypass capacitor](https://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=259107965&uq=636603288358578035) (C4) and [0.1 uF bypass capacitor](https://www.digikey.com/product-detail/en/murata-electronics-north-america/GRM219R71C104MA01J/490-12558-1-ND/5797548) (C3).  All 0805.
 
 Thank you to [thenoviceoof](https://github.com/thenoviceoof) for upgrading the parts to be more hand-solder friendly.
 
