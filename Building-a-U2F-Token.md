@@ -41,7 +41,7 @@ in programming large volumes, check out [DIY Production programming](https://git
 
 #### Using a programmer
 
-If you are using a programmer, connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
+If you are [using a programmer](https://github.com/conorpp/u2f-zero/wiki/Parts-List#programmers), connect GND, C2D, and C2CK signals to your debugger/programmer device.  Use this for reference.  You also need to plug the U2F token into a USB port on your computer.
 
 ![](http://i.imgur.com/St418gF.jpg)
 
