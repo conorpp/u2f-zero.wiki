@@ -25,7 +25,7 @@ Thank you to [thenoviceoof](https://github.com/thenoviceoof) for upgrading the p
 
 ## Programmers
 
-If your part has never been programmed, you no longer need a programmer.  You can use the build in EFMUB1 USB HID bootloader.  You will have to disable [extra functionality](https://github.com/conorpp/u2f-zero/wiki/Extras-and-Usage) like the user RNG, SEED, wink, and HID locking (none of which is necessary for U2F).  Fair warning: if something messes up and the bootloader gets overwritten, you will need a programmer to recover.
+If your part has never been programmed, you do not need a programmer.  You can use the build in EFMUB1 USB HID bootloader.  You will have to disable [extra functionality](https://github.com/conorpp/u2f-zero/wiki/Extras-and-Usage) like the user RNG, SEED, wink, and HID locking (none of which is necessary for U2F).  Fair warning: if something messes up and the bootloader gets overwritten, you will need a programmer to recover.
 
 You can also use any Arduino board as a programmer.  See this [repository to get going](https://github.com/conorpp/efm8-arduino-programmer).
 
