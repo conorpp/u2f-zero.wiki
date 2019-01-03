@@ -2,7 +2,7 @@
 
 Devices using the HID class for U2F tokens are initially only accessible to root users on Linux.  To fix this, a udev rule must be added for each particular U2F token.  For U2F Zero, do the following.
 
-Open `/etc/udev/rules.d/70-u2f.rules`
+Create `/etc/udev/rules.d/70-u2f.rules`
 
 Add the following:
 
